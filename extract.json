@@ -1,0 +1,9 @@
+Reproducible extraction instructions
+1. Open the assigned chart from the question page.
+2. Record the assignment ID shown on the chart.
+3. Select the revenue series and check all views for hidden dates.
+4. Hover over every date and record its date code and exact revenue.
+5. Save the results to report.json as whole-dollar integers.
+6. Compare every entry with the chart and check no dates are missing.
+
+Method used for this submission: manual extraction.
